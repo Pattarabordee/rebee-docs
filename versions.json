@@ -1,0 +1,36 @@
+{
+ "calc": [
+  {
+   "n": 1,
+   "date": "30 ธ.ค. 2569 เวลา 16.08 น.",
+   "note": "ฉบับแรกบนลิงก์นี้ 14 แผง 8.82 kWp",
+   "fp": "d5478b283cffd53e7b5956e021fca7b41ace15bec83a24763ae65448ddfcd4e3",
+   "files": [
+    "EVB-DESIGN-CALC-01.pdf"
+   ]
+  }
+ ],
+ "drawing": [
+  {
+   "n": 1,
+   "date": "30 ธ.ค. 2569 เวลา 16.08 น.",
+   "note": "ฉบับแรกบนลิงก์นี้ 14 แผง 8.82 kWp",
+   "fp": "7f1b6db1df1f6d64bcc3e92bc401bf2926d2e70f93c2f393350cf0c3c038a0fe",
+   "files": [
+    "EVB-PV-FORCON_A3.pdf"
+   ]
+  }
+ ],
+ "spec": [
+  {
+   "n": 1,
+   "date": "30 ธ.ค. 2569 เวลา 16.08 น.",
+   "note": "ฉบับแรกบนลิงก์นี้ 14 แผง 8.82 kWp",
+   "fp": "d8c2c9d5d732e92f5b6a5a7aed46fc87ab8cdb5d0abefe198bcb7459f16ccb4f",
+   "files": [
+    "EVB-SPEC-CALC-01.pdf",
+    "EVB-SPEC-CALC-01.xlsx"
+   ]
+  }
+ ]
+}
