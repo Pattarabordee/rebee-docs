@@ -17,6 +17,15 @@
    "files": [
     "EVB-DESIGN-CALC-01.pdf"
    ]
+  },
+  {
+   "n": 3,
+   "date": "30 ธ.ค. 2569 เวลา 19.27 น.",
+   "note": "ปรับกรอบแบบเป็นรูปแบบ กฟภ. แก้ห้องแบตเตอรี่ตามขนาดที่วัดหน้างาน ย้ายท่อ DC ลงผนังทึบ",
+   "fp": "e03edd25801e542ef5e50428bd5c002e14c8fd66ece58633f9ce1b493eedc7f1",
+   "files": [
+    "EVB-DESIGN-CALC-01.pdf"
+   ]
   }
  ],
  "drawing": [
@@ -37,6 +46,15 @@
    "files": [
     "EVB-PV-FORCON_A3.pdf"
    ]
+  },
+  {
+   "n": 3,
+   "date": "30 ธ.ค. 2569 เวลา 19.27 น.",
+   "note": "ปรับกรอบแบบเป็นรูปแบบ กฟภ. แก้ห้องแบตเตอรี่ตามขนาดที่วัดหน้างาน ย้ายท่อ DC ลงผนังทึบ",
+   "fp": "3be64435eae9a1f82905cde30e1e4a47745e9b67fbaebff63dd3aa5553e14c27",
+   "files": [
+    "EVB-PV-FORCON_A3.pdf"
+   ]
   }
  ],
  "spec": [
@@ -45,6 +63,16 @@
    "date": "30 ธ.ค. 2569 เวลา 16.08 น.",
    "note": "ฉบับแรกบนลิงก์นี้ 14 แผง 8.82 kWp",
    "fp": "d8c2c9d5d732e92f5b6a5a7aed46fc87ab8cdb5d0abefe198bcb7459f16ccb4f",
+   "files": [
+    "EVB-SPEC-CALC-01.pdf",
+    "EVB-SPEC-CALC-01.xlsx"
+   ]
+  },
+  {
+   "n": 2,
+   "date": "30 ธ.ค. 2569 เวลา 19.27 น.",
+   "note": "ปรับกรอบแบบเป็นรูปแบบ กฟภ. แก้ห้องแบตเตอรี่ตามขนาดที่วัดหน้างาน ย้ายท่อ DC ลงผนังทึบ",
+   "fp": "23498340babbc64ed149f74e1be25e457d2bdb52750c3afccb06f5474c6863c8",
    "files": [
     "EVB-SPEC-CALC-01.pdf",
     "EVB-SPEC-CALC-01.xlsx"
